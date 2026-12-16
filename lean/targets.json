@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-202546-9395-EveryPositiveMultiplicityOccursInHalfOfPascalsTriangle",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d58f359f13dc0a89736888b534e0e5c94d7a21f455226d503652e6bc52cb80d5",
+      "source": {
+        "revision": "7a2eab1890d9cc936889fd7f30d0c4141425c554",
+        "path": "README.md",
+        "sha256": "b8b385481a188dd0a13733552c5cfb7e351d1b67c1e1c729bbb26101b0ce742c",
+        "authors": [
+          "Paul Erdős",
+          "Gordon"
+        ],
+        "locator": "Paul Erdős, Some problems I presented or planned to present in my short talk (1996), equation (2) and surrounding paragraph, printed pp. 333–334, PDF pp. 1–2.",
+        "prior_credit": "Erdős records a longstanding discussion with Gordon. He reports three positions for 120 and recounts Selfridge’s report of three for 3003. Exhaustive counting gives exactly four positions for 3003 in this half, in agreement with Singmaster’s computer search and the positions listed by Matomäki, Radziwiłł, Shao, Tao, and Teräväinen. The latter authors also bound the number of occurrences in a specified interior region for sufficiently large values."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $t$, is there an integer $a$ for which $\\binom{n}{k}=a$ holds for exactly $t$ ordered pairs of integers $(n,k)$ satisfying $n>1$ and $1\\le k\\le n/2$?",
+          "title": "Erdős and Gordon’s question on exact multiplicities in Pascal’s triangle (Erdős Problem 849)",
+          "value": "A formal answer determines whether every positive number of occurrences can be achieved in the left half of Pascal’s triangle. A negative answer would establish that some positive count is missing."
+        },
+        "zh": {
+          "statement": "对每个正整数 $t$，是否都存在一个整数 $a$，使得满足 $n>1$、$1\\le k\\le n/2$ 和 $\\binom{n}{k}=a$ 的整数有序对 $(n,k)$ 恰好有 $t$ 个？",
+          "title": "埃尔德什与戈登关于杨辉三角左半恰好重数的问题（埃尔德什第 849 题）",
+          "value": "形式化目标判定杨辉三角左半部分能否实现所有正重数，计数范围包含中央项。否证将表明至少有一个正重数无法实现。"
+        }
+      }
+    }
+  }
 }
